@@ -1,7 +1,4 @@
 version: 1
-extends:
-- https://raw.githubusercontent.com/impact-scholars/impact-scholars.github.io/v0.2.0/nexus.yml
-- https://raw.githubusercontent.com/impact-scholars/isp-actions-config/v0.2.0/isp-micropublication-2025.yml
 
 project:
   authors:
@@ -69,6 +66,8 @@ project:
   github: https://github.com/impact-scholars/karalasingham-2026-nmap-celegans
   options:
     youtube: https://youtu.be/Sud1Lw9I3o4?t=287
+    oaktree-sapling:
+      edition: isp-micropublication-2025
   downloads:
   - title: Seminar Presentation
     url: https://youtu.be/Sud1Lw9I3o4?t=287
